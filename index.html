@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>الجمعية العائلية</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tajawal,Tahoma,sans-serif;background:#f1f5f9;color:#0f172a;font-size:14px}
+header{background:#064e3b;color:#fff;padding:16px}
+h1{margin:0;font-size:20px}header p{margin:4px 0 0;font-size:12px}
+main{max-width:1200px;margin:auto;padding:12px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:12px;margin-bottom:12px}
+h2{font-size:15px;margin:0 0 8px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px;text-align:center}
+th,td{border:1px solid #e2e8f0;padding:6px;white-space:nowrap}
+th{background:#f8fafc}
+td:first-child,th:first-child{position:sticky;right:0;background:#f8fafc;text-align:right;font-weight:700}
+.p{background:#d1fae5;color:#065f46}.n{background:#fff1f2;color:#be123c}.o{color:#94a3b8}
+button,select{font:inherit;padding:8px 14px;border:0;border-radius:10px;background:#e2e8f0;margin:0 0 8px 4px;cursor:pointer}
+button.on{background:#059669;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:12px}
+.stats div{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:12px}
+.stats b{display:block;font-size:18px}
+</style>
+</head>
+<body>
+<header><h1 id="title">الجمعية العائلية</h1><p id="sub">للاطلاع فقط</p></header>
+<main><div id="app" class="card">جارٍ التحميل…</div></main>
+<script>
+let data, ci = 0, tab;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');
+const fmt = n => Number(n || 0).toLocaleString('en-US');
+const sum = (a, f) => a.reduce((t, x) => t + Number(f(x) || 0), 0);
+const table = (head, rows) => `<div class="scroll"><table><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr>${rows.map(r => `<tr>${r.join('')}</tr>`).join('')}</table></div>`;
+const td = (v, c = '') => `<td class="${c}">${v}</td>`;
+const card = (t, body) => `<div class="card"><h2>${t}</h2>${body}</div>`;
+
+function render() {
+  const c = data.cycles[ci];
+  const years = Object.keys(c.years).sort();
+  if (tab !== 'all' && !years.includes(tab)) tab = years.includes(String(new Date().getFullYear())) ? String(new Date().getFullYear()) : years[0];
+  $('title').textContent = c.name;
+  $('sub').textContent = (c.subtitle || '') + ' • للاطلاع فقط';
+  const all = years.flatMap(y => c.years[y].months);
+  const paidBy = (m, months) => sum(months, mo => mo.payments[m.id] === 'تم الدفع' ? m.share : 0);
+  const stats = [
+    ['إجمالي المستحق', sum(c.members, m => m.due)],
+    ['المحصّل', sum(c.members, m => paidBy(m, all))],
+    ['المسلَّم', sum(all, mo => sum(mo.recipients || [], r => r.amount))],
+    ['المشتركون', c.members.length]
+  ];
+  let html = `<div class="stats">${stats.map(s => `<div>${s[0]}<b>${fmt(s[1])}</b></div>`).join('')}</div>`;
+  if (data.cycles.length > 1) html += `<select id="cycle">${data.cycles.map((x, i) => `<option value="${i}" ${i === ci ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select>`;
+  html += `<div>${[...years, 'all'].map(y => `<button data-t="${esc(y)}" class="${y === tab ? 'on' : ''}">${y === 'all' ? 'ملخص الجمعية' : 'سنة ' + esc(y)}</button>`).join('')}</div>`;
+
+  if (tab === 'all') {
+    html += card('ملخص المشتركين', table(['المشترك', 'السهم', 'المستحق', 'المدفوع', 'المتبقي'],
+      c.members.map(m => { const p = paidBy(m, all); return [td(esc(m.name)), td(fmt(m.share)), td(fmt(m.due)), td(fmt(p), 'p'), td(fmt(m.due - p))]; })));
+  } else {
+    const y = c.years[tab], months = y.months;
+    html += card('كشف الدفع الشهري', table(['المشترك', 'القسط', ...months.map(m => esc(m.name))],
+      c.members.map(m => [
+        td(esc(m.name) + (m.note ? `<br><small>${esc(m.note)}</small>` : '')), td(fmt(m.share)),
+        ...months.map(mo => { const s = mo.payments[m.id] || 'غير مدفوع'; return td(esc(s), s === 'تم الدفع' ? 'p' : s === 'غير مدفوع' ? 'n' : 'o'); })
+      ])));
+    const got = {};
+    const rows = months.map(mo => {
+      const list = mo.recipients || [];
+      list.forEach(r => got[r.name] = (got[r.name] || 0) + Number(r.amount || 0));
+      return [td(esc(mo.name)), td(list.map(r => `${esc(r.name)}: <b>${fmt(r.amount)}</b>`).join('<br>') || 'لا يوجد')];
+    });
+    html += card('مستلمو الأشهر', table(['الشهر', 'المستلمون'], rows));
+    html += card('استلمها كل من', table(['المستلم', 'المبلغ', 'ملاحظة الاستلام'],
+      Object.entries(got).map(([n, t]) => [td(esc(n)), td(fmt(t)), td(esc((y.signatures || {})[n] || '—'))])));
+  }
+  $('app').className = '';
+  $('app').innerHTML = html;
+  $('app').querySelectorAll('[data-t]').forEach(b => b.onclick = () => { tab = b.dataset.t; render(); });
+  if ($('cycle')) $('cycle').onchange = e => { ci = Number(e.target.value); render(); };
+}
+
+fetch('./data.json?t=' + Date.now(), { cache: 'no-store' })
+  .then(r => { if (!r.ok) throw 0; return r.json(); })
+  .then(d => { data = d; ci = Math.max(0, d.cycles.findIndex(c => c.id === d.activeCycleId)); render(); })
+  .catch(() => $('app').textContent = 'تعذر تحميل البيانات (data.json). حاول لاحقاً.');
+</script>
+</body>
+</html>

@@ -1,0 +1,1143 @@
+{
+  "activeCycleId": "jamia-2024-2028",
+  "cycles": [
+    {
+      "id": "jamia-2024-2028",
+      "name": "الجمعية العائلية (2024 – 2028)",
+      "subtitle": "مدة الجمعية: 50 شهراً • من نهاية إبريل 2024م إلى نهاية مايو 2028م",
+      "members": [
+        {
+          "id": "yaqoub",
+          "name": "يعقوب بن خلفان",
+          "share": 100,
+          "due": 5000,
+          "note": ""
+        },
+        {
+          "id": "hilal",
+          "name": "هلال بن يعقوب",
+          "share": 300,
+          "due": 15000,
+          "note": ""
+        },
+        {
+          "id": "ismail",
+          "name": "إسماعيل يعقوب",
+          "share": 600,
+          "due": 30000,
+          "note": ""
+        },
+        {
+          "id": "ismail2",
+          "name": "إسماعيل يعقوب 2",
+          "share": 400,
+          "due": 10800,
+          "note": "بدأ الدفع من مارس 2026"
+        },
+        {
+          "id": "badr",
+          "name": "بدر بن يعقوب",
+          "share": 800,
+          "due": 40000,
+          "note": ""
+        },
+        {
+          "id": "younis",
+          "name": "يونس بن يعقوب",
+          "share": 150,
+          "due": 7500,
+          "note": ""
+        },
+        {
+          "id": "mohammed",
+          "name": "محمد بن يعقوب",
+          "share": 450,
+          "due": 22500,
+          "note": ""
+        },
+        {
+          "id": "abdullah",
+          "name": "عبدالله بن يعقوب",
+          "share": 350,
+          "due": 15750,
+          "note": "بدأ الدفع من سبتمبر 2024"
+        }
+      ],
+      "years": {
+        "2024": {
+          "months": [
+            {
+              "id": "y2024_m4",
+              "monthIndex": 3,
+              "name": "إبريل",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "لم يشترك"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2400
+                }
+              ]
+            },
+            {
+              "id": "y2024_m5",
+              "monthIndex": 4,
+              "name": "مايو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "لم يشترك"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2400
+                }
+              ]
+            },
+            {
+              "id": "y2024_m6",
+              "monthIndex": 5,
+              "name": "يونيو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "لم يشترك"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2400
+                }
+              ]
+            },
+            {
+              "id": "y2024_m7",
+              "monthIndex": 6,
+              "name": "يوليو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "لم يشترك"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2400
+                }
+              ]
+            },
+            {
+              "id": "y2024_m8",
+              "monthIndex": 7,
+              "name": "أغسطس",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "لم يشترك"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2400
+                }
+              ]
+            },
+            {
+              "id": "y2024_m9",
+              "monthIndex": 8,
+              "name": "سبتمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2024_m10",
+              "monthIndex": 9,
+              "name": "أكتوبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2024_m11",
+              "monthIndex": 10,
+              "name": "نوفمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2024_m12",
+              "monthIndex": 11,
+              "name": "ديسمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "mohammed",
+                  "name": "محمد بن يعقوب",
+                  "amount": 2250
+                },
+                {
+                  "memberId": "yaqoub",
+                  "name": "يعقوب بن خلفان",
+                  "amount": 500
+                }
+              ]
+            }
+          ],
+          "signatures": {}
+        },
+        "2025": {
+          "months": [
+            {
+              "id": "y2025_m1",
+              "monthIndex": 0,
+              "name": "يناير",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "yaqoub",
+                  "name": "يعقوب بن خلفان",
+                  "amount": 2000
+                },
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m2",
+              "monthIndex": 1,
+              "name": "فبراير",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "younis",
+                  "name": "يونس بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m3",
+              "monthIndex": 2,
+              "name": "مارس",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "yaqoub",
+                  "name": "يعقوب بن خلفان",
+                  "amount": 2500
+                },
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 150
+                },
+                {
+                  "memberId": "younis",
+                  "name": "يونس بن يعقوب",
+                  "amount": 100
+                }
+              ]
+            },
+            {
+              "id": "y2025_m4",
+              "monthIndex": 3,
+              "name": "إبريل",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "younis",
+                  "name": "يونس بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m5",
+              "monthIndex": 4,
+              "name": "مايو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "younis",
+                  "name": "يونس بن يعقوب",
+                  "amount": 1900
+                },
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 850
+                }
+              ]
+            },
+            {
+              "id": "y2025_m6",
+              "monthIndex": 5,
+              "name": "يونيو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2000
+                },
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m7",
+              "monthIndex": 6,
+              "name": "يوليو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m8",
+              "monthIndex": 7,
+              "name": "أغسطس",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m9",
+              "monthIndex": 8,
+              "name": "سبتمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m10",
+              "monthIndex": 9,
+              "name": "أكتوبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m11",
+              "monthIndex": 10,
+              "name": "نوفمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2025_m12",
+              "monthIndex": 11,
+              "name": "ديسمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            }
+          ],
+          "signatures": {}
+        },
+        "2026": {
+          "months": [
+            {
+              "id": "y2026_m1",
+              "monthIndex": 0,
+              "name": "يناير",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2026_m2",
+              "monthIndex": 1,
+              "name": "فبراير",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "-",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 2750
+                }
+              ]
+            },
+            {
+              "id": "y2026_m3",
+              "monthIndex": 2,
+              "name": "مارس",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 3150
+                }
+              ]
+            },
+            {
+              "id": "y2026_m4",
+              "monthIndex": 3,
+              "name": "إبريل",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 3150
+                }
+              ]
+            },
+            {
+              "id": "y2026_m5",
+              "monthIndex": 4,
+              "name": "مايو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 850
+                },
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 2300
+                }
+              ]
+            },
+            {
+              "id": "y2026_m6",
+              "monthIndex": 5,
+              "name": "يونيو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 3150
+                }
+              ]
+            },
+            {
+              "id": "y2026_m7",
+              "monthIndex": 6,
+              "name": "يوليو",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 2150
+                },
+                {
+                  "memberId": "hilal",
+                  "name": "هلال بن يعقوب",
+                  "amount": 1000
+                }
+              ]
+            },
+            {
+              "id": "y2026_m8",
+              "monthIndex": 7,
+              "name": "أغسطس",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 3150
+                }
+              ]
+            },
+            {
+              "id": "y2026_m9",
+              "monthIndex": 8,
+              "name": "سبتمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "abdullah",
+                  "name": "عبدالله بن يعقوب",
+                  "amount": 1350
+                },
+                {
+                  "memberId": "hilal",
+                  "name": "هلال بن يعقوب",
+                  "amount": 1800
+                }
+              ]
+            },
+            {
+              "id": "y2026_m10",
+              "monthIndex": 9,
+              "name": "أكتوبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 3150
+                }
+              ]
+            },
+            {
+              "id": "y2026_m11",
+              "monthIndex": 10,
+              "name": "نوفمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "hilal",
+                  "name": "هلال بن يعقوب",
+                  "amount": 3150
+                }
+              ]
+            },
+            {
+              "id": "y2026_m12",
+              "monthIndex": 11,
+              "name": "ديسمبر",
+              "payments": {
+                "yaqoub": "تم الدفع",
+                "hilal": "تم الدفع",
+                "ismail": "تم الدفع",
+                "ismail2": "تم الدفع",
+                "badr": "تم الدفع",
+                "younis": "تم الدفع",
+                "mohammed": "تم الدفع",
+                "abdullah": "تم الدفع"
+              },
+              "recipients": [
+                {
+                  "memberId": "hilal",
+                  "name": "هلال بن يعقوب",
+                  "amount": 2150
+                },
+                {
+                  "memberId": "ismail",
+                  "name": "إسماعيل بن يعقوب",
+                  "amount": 1000
+                }
+              ]
+            }
+          ],
+          "signatures": {}
+        },
+        "2027": {
+          "months": [
+            {
+              "id": "y2027_m1",
+              "monthIndex": 0,
+              "name": "يناير",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m2",
+              "monthIndex": 1,
+              "name": "فبراير",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m3",
+              "monthIndex": 2,
+              "name": "مارس",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m4",
+              "monthIndex": 3,
+              "name": "إبريل",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m5",
+              "monthIndex": 4,
+              "name": "مايو",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m6",
+              "monthIndex": 5,
+              "name": "يونيو",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m7",
+              "monthIndex": 6,
+              "name": "يوليو",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m8",
+              "monthIndex": 7,
+              "name": "أغسطس",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m9",
+              "monthIndex": 8,
+              "name": "سبتمبر",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m10",
+              "monthIndex": 9,
+              "name": "أكتوبر",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m11",
+              "monthIndex": 10,
+              "name": "نوفمبر",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2027_m12",
+              "monthIndex": 11,
+              "name": "ديسمبر",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            }
+          ],
+          "signatures": {}
+        },
+        "2028": {
+          "months": [
+            {
+              "id": "y2028_m1",
+              "monthIndex": 0,
+              "name": "يناير",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2028_m2",
+              "monthIndex": 1,
+              "name": "فبراير",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2028_m3",
+              "monthIndex": 2,
+              "name": "مارس",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2028_m4",
+              "monthIndex": 3,
+              "name": "إبريل",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            },
+            {
+              "id": "y2028_m5",
+              "monthIndex": 4,
+              "name": "مايو",
+              "payments": {
+                "yaqoub": "غير مدفوع",
+                "hilal": "غير مدفوع",
+                "ismail": "غير مدفوع",
+                "ismail2": "غير مدفوع",
+                "badr": "غير مدفوع",
+                "younis": "غير مدفوع",
+                "mohammed": "غير مدفوع",
+                "abdullah": "غير مدفوع"
+              },
+              "recipients": []
+            }
+          ],
+          "signatures": {}
+        }
+      }
+    }
+  ]
+}
